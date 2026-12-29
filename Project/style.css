@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.container {
+    height: 100vh;
+    width: 100%;
+    background-image:
+        linear-gradient(
+            rgba(0,0,0,0.65),
+            rgba(0,0,0,0.75)
+        ),
+        url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.logo {
+    position: absolute;
+    top: 25px;
+    left: 55px;
+    color: #e50914;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.login-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 420px;
+    min-height: 590px;
+    padding: 55px 50px;
+    background: rgba(0,0,0,0.85);
+    border-radius: 5px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    height: 55px;
+    padding: 15px;
+    margin-bottom: 18px;
+    background: #333;
+    border: 1px solid #777;
+    border-radius: 4px;
+    color: white;
+    font-size: 16px;
+}
+
+.signin {
+    width: 100%;
+    height: 48px;
+    background: #e50914;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.signin:hover {
+    background: #b20710;
+}
+
+.or {
+    text-align: center;
+    margin: 18px;
+    color: #aaa;
+}
+
+.code {
+    width: 100%;
+    height: 45px;
+    background: #444;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.forgot {
+    display: block;
+    text-align: center;
+    margin: 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.forgot:hover {
+    text-decoration: underline;
+}
+
+.remember {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.signup {
+    margin-top: 40px;
+    color: #aaa;
+    font-size: 16px;
+}
+
+.signup a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.signup a:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    margin-top: 20px;
+    color: #888;
+    font-size: 12px;
+}
+
+@media (max-width: 500px) {
+    .logo {
+        left: 20px;
+    }
+
+    .login-box {
+        width: 100%;
+        padding: 35px 25px;
+    }
+}
